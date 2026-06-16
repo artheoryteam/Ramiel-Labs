@@ -1,0 +1,6 @@
+{
+  "name": "Ramiel Labs - Premium Etsy Automation Systems",
+  "description": "Enterprise-grade automation, custom AI pipelines, and complete business infrastructure for automated Etsy ecommerce stores. Scale without overhead.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
