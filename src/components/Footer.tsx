@@ -33,10 +33,10 @@ export default function Footer({ onOpenAdmin }: FooterProps) {
             <div className="flex items-center gap-2.5 pt-2">
               <Mail className="w-4.5 h-4.5 text-neutral-500" />
               <a
-                href="mailto:support@ramiellabs.com"
+                href="mailto:support@anaramiela.com"
                 className="font-mono text-xs text-neutral-300 hover:text-white dark:text-neutral-300 dark:hover:text-white light:text-brand-700 light:hover:text-brand-950 transition-colors"
               >
-                support@ramiellabs.com
+                support@anaramiela.com
               </a>
             </div>
           </div>
